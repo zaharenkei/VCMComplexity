@@ -22,6 +22,8 @@ The modifiers affect damage taken, body-part injury chance, hunger, thirst,
 and endurance drain. Each trait has its own sandbox percentage setting, so
 server owners can tune the strengths independently.
 
+Available languages: English, Spanish, Simplified Chinese, and Russian.
+
 ## Installation
 
 1. Copy the VCMComplexity root folder into `%USERPROFILE%\Zomboid\mods\`. 
